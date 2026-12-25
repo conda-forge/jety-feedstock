@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.4"
+  version: "0.1.6"
 
 package:
   name: jety
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/j/jety/jety-${{ version }}.tar.gz
-  sha256: b648e90300795bac6147a532bd249a96e67cb67e2fa01c6a89e0d5e2bedd4eb9
+  sha256: 9c1de7082451fdd263ce70f60acde43617340af7c7d2f27da892dc40df7c16b7
 
 build:
   number: 0
@@ -23,7 +23,7 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - fastcore >=2.3.28
+    - fastcore >=2.3.35
 
 tests:
   - python:
