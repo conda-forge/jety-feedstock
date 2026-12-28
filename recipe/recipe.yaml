@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.7"
+  version: "0.1.8"
 
 package:
   name: jety
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/j/jety/jety-${{ version }}.tar.gz
-  sha256: 978e4ddf472fccd59c026fba92cba976c75d6c05ae4b28009d8ceb45237e6f20
+  sha256: 49964cff2abbb505040e4d9f94f981623549c8ba4669541dcec1a6637b67ff96
 
 build:
   number: 0
